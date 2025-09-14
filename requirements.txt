@@ -1,0 +1,11 @@
+streamlit>=1.20
+pandas>=1.5
+numpy
+ydata-profiling
+openpyxl
+plotly
+sqlalchemy
+passlib[bcrypt]
+python-dotenv
+pytest
+dill
